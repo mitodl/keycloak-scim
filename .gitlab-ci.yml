@@ -1,6 +1,6 @@
 package:
   image:
-    name: gradle:jdk11@sha256:2bf90c62924e0c8f6cff4f0f37476a60e39d47819d8f9e034ad725d5192e0b46
+    name: gradle:jdk11@sha256:7d0b4560516cf54753ebd2898ae0bf7de80f91ed56f0764f37d6aa597d487be4
   script:
     - gradle jar shadowjar
     - gradle -b legacy-build.gradle shadowjar
