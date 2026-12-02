@@ -1,0 +1,66 @@
+{
+  "reviews": {
+    "auto": true,
+    "autoOnPush": false,
+    "autoOnPushFullReview": false,
+    "autoOnDraft": true,
+    "autoAfterWorkflow": {
+      "enabled": false,
+      "excludeWorkflows": [],
+      "notificationComments": false
+    },
+    "autoApprove": false,
+    "requestChanges": false,
+    "postOutsideDiffAsComments": false,
+    "codeSuggestionsSkipFiles": [
+      "*.lock",
+      "**/*.lock",
+      "package-lock.json",
+      "**/package-lock.json",
+      "pnpm-lock.yaml",
+      "**/pnpm-lock.yaml",
+      "go.sum",
+      "**/go.sum"
+    ],
+    "codeSuggestions": true,
+    "sensitivity": "medium",
+    "excludedLabels": [],
+    "excludedUsers": [
+      "renovate[bot]",
+      "renovate",
+      "dependabot[bot]",
+      "dependabot",
+      "odlbot"
+    ]
+  },
+  "dependencyBundler": {
+    "enabled": false
+  },
+  "summary": {
+    "auto": true,
+    "autoOnDraft": true,
+    "level": "basic",
+    "excludedLabels": [],
+    "excludedUsers": [
+      "renovate[bot]",
+      "renovate",
+      "dependabot[bot]",
+      "dependabot",
+      "odlbot"
+    ]
+  },
+  "enableCIFixer": false,
+  "guidelinesUrl": "",
+  "directoryInstructions": {
+    "enabled": false,
+    "paths": [],
+    "glob": "",
+    "discoveredPaths": [],
+    "excludedGlobPaths": []
+  },
+  "filePatternInstructions": {
+    "enabled": false,
+    "rules": []
+  },
+  "tagToTalk": false
+}
